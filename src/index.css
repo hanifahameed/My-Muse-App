@@ -1,0 +1,75 @@
+@import "tailwindcss";
+
+@theme {
+  --font-display: "Plus Jakarta Sans", system-ui, -apple-system, sans-serif;
+  --font-sans: "DM Sans", system-ui, -apple-system, sans-serif;
+  --font-urdu: "Noto Nastaliq Urdu", serif;
+  --font-mono: "JetBrains Mono", ui-monospace, SFMono-Regular, monospace;
+
+  --color-muse-canvas: #fdf8fc;
+  --color-muse-surface: #ffffff;
+  --color-muse-blush: #fdf2f8;
+  --color-muse-lavender: #f5f3ff;
+  --color-muse-border: #eddcef;
+  --color-muse-ink: #2b193d;
+  --color-muse-muted: #6c537e;
+  --color-muse-pink: #db2777;
+  --color-muse-pink-soft: #fce7f3;
+  --color-muse-purple: #7c3aed;
+  --color-muse-purple-soft: #ede9fe;
+}
+
+@layer base {
+  html {
+    font-family: var(--font-sans);
+    background-color: var(--color-muse-canvas);
+    color: var(--color-muse-ink);
+    scroll-behavior: smooth;
+  }
+
+  h1, h2, h3, h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  button, a, select, input, textarea {
+    outline-color: #c084fc;
+  }
+}
+
+.font-urdu {
+  font-family: var(--font-urdu);
+  line-height: 2.15;
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+    scroll-behavior: auto !important;
+  }
+}
+
+.muse-paper-grid {
+  background-image: radial-gradient(rgba(168, 85, 247, 0.1) 1px, transparent 1px);
+  background-size: 20px 20px;
+}
+
+.muse-soft-scroll::-webkit-scrollbar {
+  width: 6px;
+  height: 6px;
+}
+
+.muse-soft-scroll::-webkit-scrollbar-thumb {
+  background-color: #dec7e5;
+  border-radius: 9999px;
+}
+
+.muse-soft-scroll::-webkit-scrollbar-track {
+  background: transparent;
+}

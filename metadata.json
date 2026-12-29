@@ -1,0 +1,6 @@
+{
+  "name": "Muse",
+  "description": "A sweet and simple pink and purple study companion with Urdu, English, Math, Science, and Islamiyat subjects, quizzes, homework tracking, notes, and a study helper.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
